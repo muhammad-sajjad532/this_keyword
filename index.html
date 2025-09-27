@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This Keyword</title>
+</head>
+<body>
+    <h1>This Keyword</h1>
+    <p>The <code>this</code> keyword in JavaScript refers to the object it belongs to. Its value is determined by how a function is called.</p>
+    <h2>Global Context</h2>
+    <p>In the global context, <code>this</code> refers to the global object (window in browsers).</p>
+    <h2>Function Context</h2>
+    <p>In a regular function, <code>this</code> refers to the global object (or undefined in strict mode).</p>
+    <h2>Object Method Context</h2>
+    <p>When a function is called as a method of an object, <code>this</code> refers to the object the method is called on.</p>
+    <h2>Arrow Function Context</h2>
+    <p>Arrow functions do not have their own <code>this</code> context; they inherit <code>this</code> from the parent scope.</p>
+    <h2>DOM Context</h2>
+    <p>In the context of DOM events, <code>this</code> refers to the element that fired the event.</p>
+
+    <button onclick="alert(this)">Click me</button>
+
+    <script src="index.js"></script>
+</body>
+</html>
